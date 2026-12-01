@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Sriram Mandavakuriti | AI & Data Science Portfolio"
+    },
+    {
+      "path": "/admin",
+      "title": "Portfolio Admin"
+    },
+    {
+      "path": "/404",
+      "title": "Page not found"
+    }
+  ]
+}
